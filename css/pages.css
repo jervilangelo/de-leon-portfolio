@@ -436,7 +436,6 @@
 .cert-card h3 { font-size: var(--step-body); font-weight: 500; letter-spacing: -0.01em; line-height: 1.25; }
 .cert-card .link { margin-top: auto; padding-top: 8px; }
 .cert-gallery > .h3 { margin-bottom: 12px; }
-.cert-card--upcoming { outline: 1px dashed var(--muted); outline-offset: -1px; }
 @media (hover: hover) and (pointer: fine) {
   .cert-card:hover { background: var(--surface-2); transform: translateY(-4px); }
   .cert-card:hover img { transform: scale(1.05) rotate(-2deg); }
