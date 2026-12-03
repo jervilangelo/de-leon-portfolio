@@ -31,6 +31,7 @@
       ["p-schedrift", "Schedrift", "Gantt charts and schedule delay simulation", "schedrift.png"],
       ["teolohiya", "Teolohiya.site", "Christian book listings in the Philippines", "teolohiya.png"],
       ["p-pinansyalph", "PinansyalPH", "Philippine personal finance calculators", "pinansyalph.svg"],
+      ["p-bantaydns", "BantayDNS", "Open-source DNS blocklist for the Philippines", "bantaydns.svg"],
       ["p-ticketing", "Serverless Ticketing API", "HRIS support tickets and critical alerts", "", "TK"],
       ["p-ec2", "Secure EC2 Web Server", "Nginx hosting and restricted AWS access", "", "EC"],
       ["p-hris", "HRIS Template Tracker", "Daily submission checks and Power BI reporting", "", "HR"],
