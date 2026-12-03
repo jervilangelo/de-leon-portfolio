@@ -22,7 +22,7 @@
 <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/main.css?v=projects-about">
 <link rel="stylesheet" href="css/pages.css?v=about-motion">
-<link rel="stylesheet" href="css/about.css?v=5">
+<link rel="stylesheet" href="css/about.css?v=6">
 <link rel="stylesheet" href="css/books.css?v=7">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
@@ -67,24 +67,26 @@
 
 <main id="main" class="about-page">
 <section class="frame page-top profile-story" aria-labelledby="page-title">
-  <header class="profile-intro" data-reveal>
-    <h1 class="page-h1" id="page-title">About Me</h1>
-    <p class="lead">I work in HRIS technical support and build cloud projects on AWS. My interest in technology started with video games and a laptop running Windows XP.</p>
-    <nav class="profile-section-nav" aria-labelledby="profile-nav-label">
-      <p id="profile-nav-label">On this page</p>
-      <ul role="list">
-        <li><a href="#experience-title">Career progression <span aria-hidden="true">↓</span></a></li>
-        <li><a href="#about-aws-title">Technical toolkit <span aria-hidden="true">↓</span></a></li>
-        <li><a href="#more-about-me">More about me <span aria-hidden="true">↓</span></a></li>
-        <li><a href="#favorite-books">My bookshelf <span aria-hidden="true">↓</span></a></li>
-      </ul>
-    </nav>
-  </header>
   <div class="profile-story-grid">
-    <figure class="profile-portrait" data-reveal>
-      <img src="img/work/portrait-l.webp" width="720" height="720" alt="Portrait of Jervil Angelo De Leon" fetchpriority="high">
-      <figcaption>Jervil Angelo De Leon · Makati, Philippines</figcaption>
-    </figure>
+    <header class="profile-intro" data-reveal>
+      <h1 class="page-h1" id="page-title">About Me</h1>
+      <p class="lead">I work in HRIS technical support and build cloud projects on AWS. My interest in technology started with video games and a laptop running Windows XP.</p>
+    </header>
+    <div class="profile-side">
+      <figure class="profile-portrait" data-reveal>
+        <img src="img/work/portrait-l.webp" width="720" height="720" alt="Portrait of Jervil Angelo De Leon" fetchpriority="high">
+        <figcaption>Jervil Angelo De Leon · Makati, Philippines</figcaption>
+      </figure>
+      <nav class="profile-section-nav" aria-labelledby="profile-nav-label">
+        <p id="profile-nav-label">On this page</p>
+        <ul role="list">
+          <li><a href="#experience-title">Career progression <span aria-hidden="true">↓</span></a></li>
+          <li><a href="#about-aws-title">Technical toolkit <span aria-hidden="true">↓</span></a></li>
+          <li><a href="#more-about-me">More about me <span aria-hidden="true">↓</span></a></li>
+          <li><a href="#favorite-books">My bookshelf <span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </nav>
+    </div>
     <div class="profile-narrative" data-reveal>
       <p>As a kid, I started wondering how the games and applications I used actually worked. I spent a lot of time experimenting with software, debugging, and tinkering with tools like Fiddler to see what I could figure out on my own.</p>
       <p>That curiosity took me to FEU Institute of Technology, where I studied Information Technology with a specialization in Animation and Game Development. I got to design interactive experiences and write the code behind them. I liked having both sides of the work in my hands.</p>
@@ -96,7 +98,8 @@
         <a class="link" href="projects">Explore my cloud projects <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <section class="profile-career" aria-labelledby="experience-title">
+  </div>
+  <section class="profile-career" aria-labelledby="experience-title">
       <header data-reveal>
         <h2 class="h3" id="experience-title">Career progression</h2>
         <a class="link" href="journey">Read the full journey <span aria-hidden="true">→</span></a>
@@ -110,8 +113,7 @@
         <li class="profile-milestone-current" aria-current="step"><div data-reveal><h3><img src="img/work/logos/fmss.png" width="24" height="24" alt="" loading="lazy">HRIS Technical Support</h3><p>Current · Since July 2026 · First Maritime Shared Services</p></div></li>
         <li class="profile-milestone-next"><div data-reveal><h3>Cloud Engineering and Infrastructure</h3><p>Next chapter · Building and learning on AWS</p></div></li>
       </ol>
-    </section>
-  </div>
+  </section>
 </section>
 
 <section class="section frame profile-section profile-toolkit" aria-labelledby="about-aws-title">
@@ -162,13 +164,15 @@
 </section>
 
 <section class="section frame profile-section profile-personal" aria-labelledby="more-about-me">
-  <header class="profile-section-heading" data-reveal>
-    <h2 class="h2" id="more-about-me">More About Me</h2>
-  </header>
-  <div class="profile-personal-copy" data-reveal>
-    <h3 class="h3">Beyond Technology</h3>
-    <p>Outside of work, I play video games, read fiction and theology, and watch anime and television series. I also like having a side project to come back to when an idea keeps bothering me.</p>
-    <p>Open source gives me a way to share those experiments. I’m especially drawn to tools that solve a small, real problem or help fellow believers in Christ. Building them is a way for me to be creative, keep learning, and serve others.</p>
+  <div class="profile-personal-intro">
+    <header class="profile-section-heading" data-reveal>
+      <h2 class="h2" id="more-about-me">More About Me</h2>
+    </header>
+    <div class="profile-personal-copy" data-reveal>
+      <h3 class="h3">Beyond Technology</h3>
+      <p>Outside of work, I play video games, read fiction and theology, and watch anime and television series. I also like having a side project to come back to when an idea keeps bothering me.</p>
+      <p>Open source gives me a way to share those experiments. I’m especially drawn to tools that solve a small, real problem or help fellow believers in Christ. Building them is a way for me to be creative, keep learning, and serve others.</p>
+    </div>
   </div>
 <!-- Steam showcase generated by scripts/render_steam_showcase.py -->
   <section class="steam-showcase" aria-labelledby="steam-title">
