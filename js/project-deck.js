@@ -10,7 +10,7 @@
   deck.style.setProperty('--last-index', cards.length - 1);
   cards.forEach((card, index) => {
     card.style.setProperty('--index', index);
-    card.style.setProperty('--tilt', `${tilts[index]}deg`);
+    card.style.setProperty('--tilt', `${tilts[index % tilts.length]}deg`);
   });
 
   function updateLayout() {

@@ -10,7 +10,7 @@
   /* ---------------- filter ---------------- */
   var filter = document.querySelector(".pj-filter");
   var status = document.getElementById("pj-status");
-  var labels = { all: "all", cloud: "cloud and AWS", web: "website and app", automation: "automation" };
+  var labels = { all: "all", cloud: "cloud and AWS", web: "website and app", automation: "automation", dataset: "dataset" };
   if (filter) {
     document.documentElement.classList.add("pj-filters");
     filter.addEventListener("click", function (e) {
@@ -124,7 +124,7 @@
     title.textContent = card.querySelector(".pj-title").textContent;
     line.textContent = card.querySelector(".pj-line").textContent;
     poster.src = card.dataset.poster;
-    play.hidden = false;
+    play.hidden = !card.dataset.video;
     fallback.hidden = true;
 
     var list = cards.filter(function (entry) { return !entry.hidden; });

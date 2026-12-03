@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | AWS Serverless, EC2 and Automation Builds by Jervil Angelo De Leon</title>
-<meta name="description" content="Projects by Jervil Angelo De Leon: Resolve for browser protection and voluntary accountability, Teolohiya.site on Amplify Gen 2, a serverless ticketing API with Lambda, DynamoDB and SNS, a secure EC2 web server in a custom VPC, plus Schedrift Gantt charts for Microsoft Project, PinansyalPH money calculators, HRIS automation and a church website.">
+<meta name="description" content="Projects by Jervil Angelo De Leon: Resolve for browser protection and voluntary accountability, Teolohiya.site on Amplify Gen 2, a serverless ticketing API with Lambda, DynamoDB and SNS, a secure EC2 web server in a custom VPC, plus Schedrift Gantt charts for Microsoft Project, PinansyalPH money calculators, HRIS automation, a church website, and the BantayDNS open-source DNS blocklist.">
 <meta name="author" content="Jervil Angelo De Leon">
 <meta name="theme-color" content="#1c1c1c">
 <script src="js/theme.js?v=1"></script>
@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://jervilangelo.online/projects">
 <meta property="og:site_name" content="Jervil Angelo De Leon">
 <meta property="og:title" content="Projects | AWS Serverless, EC2 and Automation Builds by Jervil Angelo De Leon">
-<meta property="og:description" content="Projects by Jervil Angelo De Leon: Resolve for browser protection and voluntary accountability, Teolohiya.site on Amplify Gen 2, a serverless ticketing API with Lambda, DynamoDB and SNS, a secure EC2 web server in a custom VPC, plus Schedrift Gantt charts for Microsoft Project, PinansyalPH money calculators, HRIS automation and a church website.">
+<meta property="og:description" content="Projects by Jervil Angelo De Leon: Resolve for browser protection and voluntary accountability, Teolohiya.site on Amplify Gen 2, a serverless ticketing API with Lambda, DynamoDB and SNS, a secure EC2 web server in a custom VPC, plus Schedrift Gantt charts for Microsoft Project, PinansyalPH money calculators, HRIS automation, a church website, and the BantayDNS open-source DNS blocklist.">
 <meta property="og:image" content="https://jervilangelo.online/img/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -74,18 +74,19 @@
   </div>
   <div class="pj-bar">
     <div class="pj-filter" role="group" aria-label="Filter projects">
-      <button type="button" aria-pressed="true" data-cat="all">All <span>10</span></button>
+      <button type="button" aria-pressed="true" data-cat="all">All <span>11</span></button>
       <button type="button" aria-pressed="false" data-cat="cloud">Cloud and AWS <span>6</span></button>
       <button type="button" aria-pressed="false" data-cat="web">Websites and apps <span>5</span></button>
       <button type="button" aria-pressed="false" data-cat="automation">Automation <span>1</span></button>
+      <button type="button" aria-pressed="false" data-cat="dataset">Datasets <span>1</span></button>
     </div>
-    <p class="small muted pj-status" id="pj-status" aria-live="polite">Showing all 10 projects</p>
+    <p class="small muted pj-status" id="pj-status" aria-live="polite">Showing all 11 projects</p>
   </div>
 </section>
 
 <!-- ============ PROJECTS: one card each; the card opens its details in a dialog ============
      To add a project: copy an <article class="pj">, give it a unique id (p-name), data-cat
-     (cloud, web, automation), data-video + data-poster (or data-image + data-alt) for the
+     (cloud, web, automation, dataset), data-poster (and data-video for a showcase) for the
      dialog hero, card media, and the full write-up inside .pj-detail. -->
 <section class="frame pj-section" id="projects" aria-label="All projects">
   <div class="pj-grid" id="pj-grid">
@@ -425,6 +426,38 @@
             <span class="strip-links">
               <a class="link ext" href="https://jervilangelo.github.io/pinansyalph-v2/" target="_blank" rel="noopener">Live site</a>
               <a class="link ext" href="https://github.com/jervilangelo/pinansyalph-v2" target="_blank" rel="noopener">GitHub</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="pj" id="p-bantaydns" data-cat="dataset" data-poster="img/work/bantaydns-social.svg">
+      <div class="pj-media">
+        <img class="pj-poster" src="img/work/bantaydns-social.svg" width="1280" height="640" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="pj-body">
+        <p class="pj-kicker"><span>Open source</span><span>DNS blocklist &middot; Dataset</span></p>
+        <h3 class="pj-title">BantayDNS</h3>
+        <p class="pj-line">A free, open-source DNS blocklist and dataset for the Philippines, with reviewed domains for pornography and online gambling.</p>
+        <ul class="pj-tags" aria-label="Main tools"><li>Python</li><li>JSON Schema</li><li>GitHub Actions</li><li>GitHub Pages</li></ul>
+        <div class="pj-actions">
+          <a class="pj-open link" href="#p-bantaydns-case" aria-label="Case study for BantayDNS">Case study <span aria-hidden="true">&rarr;</span></a>
+          <a class="link ext" href="https://jervilangelo.github.io/bantaydns/" target="_blank" rel="noopener">Project website</a>
+          <a class="link ext" href="https://github.com/jervilangelo/bantaydns" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="pj-detail" id="p-bantaydns-case">
+        <p class="pj-overview">I built BantayDNS so developers, researchers, network administrators, and filtering projects can use the data in their own tools. Christian convictions guide which content the project aims to cover.</p>
+        <div class="strip-body">
+          <ul class="points">
+            <li>The Python pipeline normalizes and deduplicates hostnames. Reviewed Philippine entries carry dated evidence.</li>
+            <li>Versioned releases offer TXT and JSON hostname lists, structured CSV and JSONL, and files for compatible DNS filters and resolvers.</li>
+            <li>The project website lets users choose a collection and format and see hostname counts, matching scope, download sizes, and license terms.</li>
+          </ul>
+          <div class="strip-meta">
+            <span class="strip-links">
+              <a class="link ext" href="https://jervilangelo.github.io/bantaydns/#downloads" target="_blank" rel="noopener">Browse dataset downloads</a>
+              <a class="link ext" href="https://github.com/jervilangelo/bantaydns" target="_blank" rel="noopener">GitHub</a>
             </span>
           </div>
         </div>
@@ -945,6 +978,6 @@
 </footer>
 
 <script src="js/main.js?v=projects-about" defer></script>
-<script src="js/projects.js?v=showcase-performance" defer></script>
+<script src="js/projects.js?v=bantaydns" defer></script>
 </body>
 </html>

@@ -37,6 +37,7 @@ The portfolio brings together cloud projects, software applications, professiona
 | **[BayanihanDR](https://github.com/jervilangelo/bayanihan-dr)** | A disaster recovery proof of concept using Terraform and AWS infrastructure automation. | [Source](https://github.com/jervilangelo/bayanihan-dr) |
 | **[Schedrift](https://github.com/jervilangelo/schedrift)** | Presentation-ready project timelines, Gantt visualization, task dependencies, and delay simulation. | [Source](https://github.com/jervilangelo/schedrift) |
 | **[PinansyalPH](https://jervilangelo.github.io/pinansyalph-v2/)** | Open-source Philippine financial literacy calculators and economic data visualizations. | [Source](https://github.com/jervilangelo/pinansyalph-v2) |
+| **[BantayDNS](https://jervilangelo.github.io/bantaydns/)** | A free, open-source DNS blocklist and dataset for the Philippines, with reviewed domains for pornography and online gambling. | [Source](https://github.com/jervilangelo/bantaydns) |
 | **[ECCM Website](https://ecc-manila.org/)** | A responsive website for a local church, built as a nonprofit contribution. | [Source](https://github.com/jervilangelo/eccm-web) |
 
 The full [Projects page](https://jervilangelo.online/projects) includes additional cloud infrastructure and HRIS-related builds.
