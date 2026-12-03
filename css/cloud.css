@@ -23,6 +23,53 @@
 .hero-facts div { display: grid; gap: 2px; }
 .hero-facts dt { font-size: var(--step-lead); font-weight: 500; font-variant-numeric: tabular-nums; order: 0; }
 .hero-facts dd { margin: 0; font-size: var(--step-small); color: var(--muted); }
+.hero-fact-count { display: flex; align-items: center; gap: 8px; }
+.hero-fact-badge {
+  position: relative;
+  top: -3px;
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--surface-2);
+  border-radius: 50%;
+  background: var(--surface-hover);
+}
+.hero-fact-notification {
+  position: absolute;
+  top: -4px;
+  right: -5px;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--bg);
+  border-radius: 50%;
+  background: #c92842;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+.hero-fact-label {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  bottom: calc(100% + 5px);
+  right: 0;
+  width: max-content;
+  max-width: 11rem;
+  padding: 8px 12px;
+  border: 1px solid var(--surface-hover);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--muted);
+  font-size: var(--step-small);
+  line-height: 1.3;
+}
+.hero-fact-label strong { display: block; color: var(--accent-strong); }
+.hero-fact-badge:is(:hover, :focus-visible) .hero-fact-label { display: block; }
+.hero-facts > :first-child .hero-fact-label { left: 0; right: auto; }
 
 /* ---- portrait and smoke ---- */
 .cloud-stage {
