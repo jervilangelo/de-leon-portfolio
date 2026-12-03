@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Jervil Angelo De Leon, HRIS Technical Support Building on AWS</title>
-<meta name="description" content="About Jervil Angelo De Leon: BSIT graduate from FEU Institute of Technology working in HRIS Technical Support and building hands-on AWS cloud and infrastructure projects.">
+<title>About | Jervil Angelo De Leon, Cloud and Infrastructure</title>
+<meta name="description" content="Meet Jervil Angelo De Leon, an HRIS technical support professional learning cloud engineering through AWS and Terraform projects. Explore his career, personal projects, and bookshelf.">
 <meta name="author" content="Jervil Angelo De Leon">
 <meta name="theme-color" content="#1c1c1c">
 <script src="js/theme.js?v=1"></script>
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jervilangelo.online/about">
 <meta property="og:site_name" content="Jervil Angelo De Leon">
-<meta property="og:title" content="About | Jervil Angelo De Leon, HRIS Technical Support Building on AWS">
-<meta property="og:description" content="About Jervil Angelo De Leon: BSIT graduate from FEU Institute of Technology working in HRIS Technical Support and building hands-on AWS cloud and infrastructure projects.">
+<meta property="og:title" content="About | Jervil Angelo De Leon, Cloud and Infrastructure">
+<meta property="og:description" content="Meet Jervil Angelo De Leon, an HRIS technical support professional learning cloud engineering through AWS and Terraform projects. Explore his career, personal projects, and bookshelf.">
 <meta property="og:image" content="https://jervilangelo.online/img/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -22,6 +22,8 @@
 <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/main.css?v=projects-about">
 <link rel="stylesheet" href="css/pages.css?v=about-motion">
+<link rel="stylesheet" href="css/about.css?v=5">
+<link rel="stylesheet" href="css/books.css?v=7">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
@@ -64,139 +66,446 @@
 </header>
 
 <main id="main" class="about-page">
-<section class="frame page-top about-story" aria-labelledby="page-title">
-  <div class="grid about-grid">
-    <div class="about-intro" data-reveal>
-      <h1 class="page-h1" id="page-title">About me</h1>
-      <p class="lead">I’ve been curious about computers since I first explored Windows XP as a kid. At FEU Institute of Technology, I studied IT with a specialization in Animation and Game Development, where I got to design interactive experiences and write the code behind them.</p>
-    </div>
-    <figure class="about-portrait" data-reveal>
-      <img src="img/work/portrait-l.webp" width="720" height="720" alt="Portrait of Jervil Angelo De Leon">
+<section class="frame page-top profile-story" aria-labelledby="page-title">
+  <header class="profile-intro" data-reveal>
+    <h1 class="page-h1" id="page-title">About Me</h1>
+    <p class="lead">I work in HRIS technical support and build cloud projects on AWS. My interest in technology started with video games and a laptop running Windows XP.</p>
+    <nav class="profile-section-nav" aria-labelledby="profile-nav-label">
+      <p id="profile-nav-label">On this page</p>
+      <ul role="list">
+        <li><a href="#experience-title">Career progression <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#about-aws-title">Technical toolkit <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#more-about-me">More about me <span aria-hidden="true">↓</span></a></li>
+        <li><a href="#favorite-books">My bookshelf <span aria-hidden="true">↓</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="profile-story-grid">
+    <figure class="profile-portrait" data-reveal>
+      <img src="img/work/portrait-l.webp" width="720" height="720" alt="Portrait of Jervil Angelo De Leon" fetchpriority="high">
       <figcaption>Jervil Angelo De Leon · Makati, Philippines</figcaption>
     </figure>
-    <div class="about-text" data-reveal>
-      <p>I started my career troubleshooting hardware on site. Today, I help seafarers and office staff use their HR system. When someone reports an issue, I start by asking what they were trying to do. That often tells me where to look and whether there’s a recurring problem worth solving.</p>
-      <p>One example is the <a class="link" href="projects#p-hris">HRIS template tracker</a> I built at work. It checks submissions each day and shows the team which ones still need a follow-up.</p>
-      <p>Outside work, my love of books led me to build <a class="link" href="projects#teolohiya">Teolohiya.site</a>, where readers in the Philippines can find theological books and contact sellers directly. Deploying it on AWS taught me how to make sign-in, photo uploads, and listing moderation work together.</p>
-      <nav class="about-jump" aria-label="On this page">
-        <a class="link" href="#experience-title">Work experience <span aria-hidden="true">↓</span></a>
-        <a class="link" href="#about-aws-title">AWS services <span aria-hidden="true">↓</span></a>
-      </nav>
+    <div class="profile-narrative" data-reveal>
+      <p>As a kid, I started wondering how the games and applications I used actually worked. I spent a lot of time experimenting with software, debugging, and tinkering with tools like Fiddler to see what I could figure out on my own.</p>
+      <p>That curiosity took me to FEU Institute of Technology, where I studied Information Technology with a specialization in Animation and Game Development. I got to design interactive experiences and write the code behind them. I liked having both sides of the work in my hands.</p>
+      <p>My first professional role was as a Field Engineer. I diagnosed and repaired point-of-sale systems, workstations, business and consumer laptops, and printers at client sites.</p>
+      <p>Today I work in HRIS Technical Support at First Maritime Shared Services, helping seafarers and office teams use a newly integrated HR system. The role has taught me how enterprise systems fit into people’s day-to-day work. One small improvement was a <a class="link" href="projects#p-hris">template tracker</a> that helps our team see which submissions need a follow-up.</p>
+      <div class="profile-direction">
+        <h2 class="h3">Where I’m heading</h2>
+        <p>I’m learning cloud infrastructure by building on AWS and testing what I deploy. I’d like to grow into a Cloud Engineer on a team where I can learn from others and help build systems people can rely on.</p>
+        <a class="link" href="projects">Explore my cloud projects <span aria-hidden="true">→</span></a>
+      </div>
     </div>
+    <section class="profile-career" aria-labelledby="experience-title">
+      <header data-reveal>
+        <h2 class="h3" id="experience-title">Career progression</h2>
+        <a class="link" href="journey">Read the full journey <span aria-hidden="true">→</span></a>
+      </header>
+      <ol class="profile-milestones">
+        <li><div data-reveal><h3>Exploring computers</h3><p>Childhood · Windows XP, games, and software experiments</p></div></li>
+        <li><div data-reveal><h3><img src="img/work/logos/ama.png" width="24" height="24" alt="" loading="lazy">Information and Communications Technology</h3><p>Senior high school · AMA</p></div></li>
+        <li><div data-reveal><h3><img src="img/work/logos/feu-tech.png" width="24" height="24" alt="" loading="lazy">BS Information Technology</h3><p>FEU Institute of Technology · Animation and Game Development</p></div></li>
+        <li><div data-reveal><h3>Back-end development intern</h3><p>Jan–Jul 2024 · TechFactors Inc. · C# and REST APIs</p></div></li>
+        <li><div data-reveal><h3><img src="img/work/logos/hp.svg" width="24" height="24" alt="" loading="lazy">Field Engineer</h3><p>May–Nov 2025 · HP Service Center / Actionlabs</p></div></li>
+        <li class="profile-milestone-current" aria-current="step"><div data-reveal><h3><img src="img/work/logos/fmss.png" width="24" height="24" alt="" loading="lazy">HRIS Technical Support</h3><p>Current · Since July 2026 · First Maritime Shared Services</p></div></li>
+        <li class="profile-milestone-next"><div data-reveal><h3>Cloud Engineering and Infrastructure</h3><p>Next chapter · Building and learning on AWS</p></div></li>
+      </ol>
+    </section>
   </div>
 </section>
-<section class="section frame about-index" aria-labelledby="experience-title">
-  <div class="about-index-heading" data-reveal>
-    <h2 class="h2" id="experience-title">Work experience</h2>
-    <a class="link" href="resume">Read my full Resume/CV <span aria-hidden="true">&rarr;</span></a>
+
+<section class="section frame profile-section profile-toolkit" aria-labelledby="about-aws-title">
+  <header class="profile-section-heading" data-reveal>
+    <h2 class="h2" id="about-aws-title">Technologies I Work With</h2>
+    <a class="link" href="projects#services">Browse the project stacks <span aria-hidden="true">→</span></a>
+  </header>
+  <div class="profile-tool-groups">
+    <section class="profile-tool-group" data-reveal>
+      <h3>Infrastructure and delivery</h3>
+      <dl>
+        <div><dt title="Infrastructure as code for Opsentra and BayanihanDR."><img src="img/tools/terraform.svg" width="32" height="32" alt="" loading="lazy">Terraform</dt><dd>Infrastructure as code for Opsentra and BayanihanDR.</dd></div>
+        <div><dt title="CI checks and demo deployments for BayanihanDR."><img src="img/about/github-actions.svg" width="32" height="32" alt="" loading="lazy">GitHub Actions</dt><dd>CI checks and demo deployments for BayanihanDR.</dd></div>
+        <div><dt title="Runs the sample FastAPI and PostgreSQL application in BayanihanDR."><img src="img/about/docker.svg" width="32" height="32" alt="" loading="lazy">Docker</dt><dd>Runs the sample FastAPI and PostgreSQL application in BayanihanDR.</dd></div>
+        <div><dt title="Runs Nginx on Secure EC2 and the BayanihanDR recovery host."><img src="img/about/linux.svg" width="32" height="32" alt="" loading="lazy">Linux</dt><dd>Runs Nginx on Secure EC2 and the BayanihanDR recovery host.</dd></div>
+        <div><dt title="Defines Teolohiya.site infrastructure through Amplify Gen 2."><img src="img/aws/AWSCloudDevelopmentKit.svg" width="32" height="32" alt="" loading="lazy">AWS CDK</dt><dd>Defines Teolohiya.site infrastructure through Amplify Gen 2.</dd></div>
+      </dl>
+    </section>
+    <section class="profile-tool-group" data-reveal>
+      <h3>AWS compute, networking and storage</h3>
+      <dl>
+        <div><dt title="Runs the Secure EC2 web server and a temporary disaster recovery host."><img src="img/aws/AmazonEC2.svg" width="32" height="32" alt="" loading="lazy">Amazon EC2</dt><dd>Runs the Secure EC2 web server and a temporary disaster recovery host.</dd></div>
+        <div><dt title="Defines subnets and routing for Secure EC2 and BayanihanDR."><img src="img/aws/AmazonVirtualPrivateCloud.svg" width="32" height="32" alt="" loading="lazy">Amazon VPC</dt><dd>Defines subnets and routing for Secure EC2 and BayanihanDR.</dd></div>
+        <div><dt title="Stores listing photos, verified backups, and Terraform state."><img src="img/aws/AmazonSimpleStorageService.svg" width="32" height="32" alt="" loading="lazy">Amazon S3</dt><dd>Stores listing photos, verified backups, and Terraform state.</dd></div>
+        <div><dt title="Delivers Teolohiya.site through Amplify Hosting."><img src="img/aws/AmazonCloudFront.svg" width="32" height="32" alt="" loading="lazy">Amazon CloudFront</dt><dd>Delivers Teolohiya.site through Amplify Hosting.</dd></div>
+        <div><dt title="Stores support tickets and Opsentra incidents."><img src="img/aws/AmazonDynamoDB.svg" width="32" height="32" alt="" loading="lazy">Amazon DynamoDB</dt><dd>Stores support tickets and Opsentra incidents.</dd></div>
+      </dl>
+    </section>
+    <section class="profile-tool-group" data-reveal>
+      <h3>AWS applications and operations</h3>
+      <dl>
+        <div><dt title="Handles API requests, moderation, and incident events."><img src="img/aws/AWSLambda.svg" width="32" height="32" alt="" loading="lazy">AWS Lambda</dt><dd>Handles API requests, moderation, and incident events.</dd></div>
+        <div><dt title="Exposes the Ticketing API and Opsentra’s authenticated API."><img src="img/aws/AmazonAPIGateway.svg" width="32" height="32" alt="" loading="lazy">Amazon API Gateway</dt><dd>Exposes the Ticketing API and Opsentra’s authenticated API.</dd></div>
+        <div><dt title="Scopes permissions for functions, instances, and backups."><img src="img/aws/AWSIdentityandAccessManagement.svg" width="32" height="32" alt="" loading="lazy">AWS IAM</dt><dd>Scopes permissions for functions, instances, and backups.</dd></div>
+        <div><dt title="Collects logs and tracks health and error signals."><img src="img/aws/AmazonCloudWatch.svg" width="32" height="32" alt="" loading="lazy">Amazon CloudWatch</dt><dd>Collects logs and tracks health and error signals.</dd></div>
+        <div><dt title="Hosts Teolohiya.site and deploys its backend."><img src="img/aws/AWSAmplify.svg" width="32" height="32" alt="" loading="lazy">AWS Amplify</dt><dd>Hosts Teolohiya.site and deploys its backend.</dd></div>
+        <div><dt title="Provides Session Manager access and runs approved Opsentra runbooks."><img src="img/aws/AWSSystemsManager.svg" width="32" height="32" alt="" loading="lazy">AWS Systems Manager</dt><dd>Provides Session Manager access and runs approved Opsentra runbooks.</dd></div>
+      </dl>
+    </section>
+    <section class="profile-tool-group" data-reveal>
+      <h3>Languages I build with</h3>
+      <dl>
+        <div><dt title="Used in Opsentra and BayanihanDR."><img src="img/about/python.svg" width="32" height="32" alt="" loading="lazy">Python</dt><dd>Used in Opsentra and BayanihanDR.</dd></div>
+        <div><dt title="Used in Resolve and cloud project dashboards."><img src="img/about/typescript.svg" width="32" height="32" alt="" loading="lazy">TypeScript</dt><dd>Used in Resolve and cloud project dashboards.</dd></div>
+      </dl>
+    </section>
   </div>
-  <ol class="about-experience">
-    <li data-reveal>
-      <p class="about-role-date"><time datetime="2026-07">July 2026</time> to present</p>
-      <div>
-        <h3>HRIS Technical Support</h3>
-        <p class="muted">First Maritime Shared Services / PTC Group · Makati City</p>
-        <ul class="points">
-          <li>Provide Level 1 support for seafarers and office staff, resolve user issues, and escalate complex cases.</li>
-          <li>Coordinate data gathering and template completion with the implementation vendor.</li>
-          <li>Built a <a class="link" href="projects#p-hris">template tracker</a> to automate progress checks. Document recurring issues and known fixes for the support team.</li>
-        </ul>
+</section>
+
+<section class="section frame profile-section profile-personal" aria-labelledby="more-about-me">
+  <header class="profile-section-heading" data-reveal>
+    <h2 class="h2" id="more-about-me">More About Me</h2>
+  </header>
+  <div class="profile-personal-copy" data-reveal>
+    <h3 class="h3">Beyond Technology</h3>
+    <p>Outside of work, I play video games, read fiction and theology, and watch anime and television series. I also like having a side project to come back to when an idea keeps bothering me.</p>
+    <p>Open source gives me a way to share those experiments. I’m especially drawn to tools that solve a small, real problem or help fellow believers in Christ. Building them is a way for me to be creative, keep learning, and serve others.</p>
+  </div>
+<!-- Steam showcase generated by scripts/render_steam_showcase.py -->
+  <section class="steam-showcase" aria-labelledby="steam-title">
+    <header class="steam-overview">
+      <div class="steam-banner"><img src="img/about/steam-background.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+      <div class="steam-details">
+        <div class="steam-identity">
+          <img src="img/about/steam-avatar.webp" width="184" height="184" alt="" loading="lazy">
+          <div><h3 class="h3" id="steam-title">Pilgr1m</h3><p>Steam level 21</p></div>
+          <a class="steam-featured-badge" href="https://steamcommunity.com/id/plgrm777/gamecards/730">
+            <img src="img/about/steam/badge-global-sentinel.webp" width="48" height="48" alt="" loading="lazy">
+            <span><strong>Global Sentinel</strong><small>Featured badge</small></span>
+          </a>
+        </div>
+        <dl class="steam-stats">
+          <div><dt>Games owned</dt><dd>92</dd></div>
+          <div><dt>Achievements</dt><dd>614</dd></div>
+          <div><dt>Rare achievements</dt><dd>249</dd></div>
+          <div><dt>Badges</dt><dd>12</dd></div>
+        </dl>
+        <p class="steam-meta"><a class="link" href="https://steamcommunity.com/id/plgrm777/">View Steam profile <span aria-hidden="true">↗</span></a> <span>Profile snapshot · <time datetime="2026-12-03">Dec 3, 2026</time></span></p>
+      </div>
+    </header>
+    <section class="steam-section" aria-labelledby="steam-workshop">
+      <div class="steam-section-heading">
+        <h4 class="h3" id="steam-workshop">Workshop Showcase</h4>
+        <button class="steam-art-toggle" type="button" aria-controls="steam-workshop-art" hidden>Play animation</button>
+      </div>
+      <div class="steam-workshop-art" id="steam-workshop-art" role="img" aria-label="Animated Joyboy artwork in five panels">
+        <img src="img/about/steam/workshop-3625848711.webp" data-animated-src="img/about/steam/workshop-3625848711.gif" width="150" height="430" alt="" loading="lazy" decoding="async">
+        <img src="img/about/steam/workshop-3625848966.webp" data-animated-src="img/about/steam/workshop-3625848966.gif" width="150" height="430" alt="" loading="lazy" decoding="async">
+        <img src="img/about/steam/workshop-3625849060.webp" data-animated-src="img/about/steam/workshop-3625849060.gif" width="150" height="430" alt="" loading="lazy" decoding="async">
+        <img src="img/about/steam/workshop-3625849168.webp" data-animated-src="img/about/steam/workshop-3625849168.gif" width="150" height="430" alt="" loading="lazy" decoding="async">
+        <img src="img/about/steam/workshop-3625849408.webp" data-animated-src="img/about/steam/workshop-3625849408.gif" width="150" height="430" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section class="steam-section" aria-labelledby="steam-games">
+      <div class="steam-section-heading"><h4 class="h3" id="steam-games">Most Played Games</h4></div>
+      <p class="steam-games-status">Lifetime playtime isn’t publicly visible on Steam.</p>
+    </section>
+  </section>
+<!-- End Steam showcase -->
+  <section class="profile-faith" aria-labelledby="faith-title">
+    <div data-reveal>
+      <h3 class="h3" id="faith-title">Faith and personal projects</h3>
+      <p>My faith shapes some of the problems I choose to work on. I hope these projects can be useful to other people, including fellow believers looking for practical tools.</p>
+    </div>
+    <ul class="profile-projects" role="list">
+      <li data-reveal><img src="img/work/logos/resolve.svg" alt="" width="40" height="40" loading="lazy"><div><h4><a class="link" href="https://github.com/jervilangelo/resolve">Resolve</a></h4><p>A browser extension for more intentional browsing, with on-device blur and a focus timer.</p></div></li>
+      <li data-reveal><img src="img/work/logos/bantaydns.svg" alt="" width="40" height="40" loading="lazy"><div><h4><a class="link" href="https://github.com/jervilangelo/bantaydns">BantayDNS</a></h4><p>An open-source DNS blocklist for the Philippine web, maintained with my Christian convictions in mind.</p></div></li>
+      <li data-reveal><img src="img/work/logos/teolohiya.png" alt="" width="40" height="40" loading="lazy"><div><h4><a class="link" href="projects#teolohiya">Teolohiya.site</a></h4><p>A place for Filipino readers to find theological books and connect with sellers.</p></div></li>
+    </ul>
+  </section>
+</section>
+
+<!-- Book geometry adapted from Manoela Ilic’s Codrops 3D Book Showcase:
+     https://tympanus.net/codrops/2013/01/08/3d-book-showcase/ -->
+<section class="section frame profile-section reading-library" aria-labelledby="favorite-books">
+  <header class="reading-heading" data-reveal>
+    <div>
+      <h2 class="h2" id="favorite-books">My Bookshelf</h2>
+      </div>
+    <div class="reading-shelf-controls" hidden>
+      <button type="button" aria-controls="reading-shelf" aria-label="Scroll books left"><span aria-hidden="true">←</span></button>
+      <button type="button" aria-controls="reading-shelf" aria-label="Scroll books right"><span aria-hidden="true">→</span></button>
+    </div>
+  </header>
+  <ol class="reading-list" id="reading-shelf" role="list" tabindex="0" aria-labelledby="favorite-books">
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.240209">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780156012195" src="img/books/the-little-prince.webp" width="383" height="475" loading="lazy" decoding="async" alt="Published cover of The Little Prince">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-little-prince">The Little Prince</h3>
+        <p class="reading-author">Antoine de Saint-Exupéry</p>
       </div>
     </li>
-    <li data-reveal>
-      <p class="about-role-date"><time datetime="2025-05">May</time> to <time datetime="2025-11">November 2025</time></p>
-      <div>
-        <h3>Field / Onsite Engineer</h3>
-        <p class="muted">HP Service Center / Actionlabs IT Services Phils Corp · Makati City</p>
-        <p>Installed operating systems and diagnosed and repaired printers, POS systems, laptops, and workstations at client sites.</p>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.612903">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780316769174" src="img/books/the-catcher-in-the-rye.webp" width="310" height="500" loading="lazy" decoding="async" alt="Published cover of The Catcher in the Rye">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-catcher-in-the-rye">The Catcher in the Rye</h3>
+        <p class="reading-author">J. D. Salinger</p>
       </div>
     </li>
-    <li data-reveal>
-      <p class="about-role-date"><time datetime="2024-01">January</time> to <time datetime="2024-07">July 2024</time></p>
-      <div>
-        <h3>IT Intern / C# Programmer</h3>
-        <p class="muted">TechFactors Inc. · Quezon City</p>
-        <p>Developed front-end and back-end features for company applications in C# alongside the development team.</p>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.4">
+          <div class="reading-front-art">
+            <img data-cover-source="https://commons.wikimedia.org/wiki/File:Dostoyevski_-_White_Nights_(1865).jpg" src="img/books/white-nights.webp" width="440" height="616" loading="lazy" decoding="async" alt="Cover of the 1865 Russian edition of White Nights and Other Stories">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="white-nights">White Nights</h3>
+        <p class="reading-author">Fyodor Dostoevsky</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.757812">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780140177374" src="img/books/the-pearl.webp" width="256" height="450" loading="lazy" decoding="async" alt="Published cover of The Pearl">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-pearl">The Pearl</h3>
+        <p class="reading-author">John Steinbeck</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage">
+          <div class="reading-front-art">
+            <img data-cover-source="https://standardebooks.org/ebooks/fyodor-dostoevsky/notes-from-underground/constance-garnett" src="img/books/notes-from-underground.webp" width="440" height="660" loading="lazy" decoding="async" alt="Standard Ebooks edition cover of Notes from Underground">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="notes-from-underground">Notes from Underground</h3>
+        <p class="reading-author">Fyodor Dostoevsky</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.633987">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780691170473" src="img/books/the-lily-of-the-field.webp" width="306" height="500" loading="lazy" decoding="async" alt="Published cover of The Lily of the Field and the Bird of the Air">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-lily-of-the-field">The Lily of the Field and the Bird of the Air</h3>
+        <p class="reading-author">Søren Kierkegaard</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.501502">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780842339650" src="img/books/the-holiness-of-god.webp" width="333" height="500" loading="lazy" decoding="async" alt="Published cover of The Holiness of God">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-holiness-of-god">The Holiness of God</h3>
+        <p class="reading-author">R. C. Sproul</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.497006">
+          <div class="reading-front-art">
+            <img data-cover-source="https://www.desiringgod.org/books/desiring-god" src="img/books/desiring-god.webp" width="334" height="500" loading="lazy" decoding="async" alt="Published cover of Desiring God">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="desiring-god">Desiring God</h3>
+        <p class="reading-author">John Piper</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.552795">
+          <div class="reading-front-art">
+            <img data-cover-source="https://heritagebooks.org/products/a-habitual-sight-of-him" src="img/books/a-habitual-sight-of-him.webp" width="322" height="500" loading="lazy" decoding="async" alt="Published cover of A Habitual Sight of Him: The Christian’s Knowledge of Christ">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="a-habitual-sight-of-him">A Habitual Sight of Him: The Christian’s Knowledge of Christ</h3>
+        <p class="reading-author">Thomas Goodwin</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.537879">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9781433566134" src="img/books/gentle-and-lowly.webp" width="264" height="406" loading="lazy" decoding="async" alt="Published cover of Gentle and Lowly">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="gentle-and-lowly">Gentle and Lowly</h3>
+        <p class="reading-author">Dane Ortlund</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.493711">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780842373517" src="img/books/true-spirituality.webp" width="318" height="475" loading="lazy" decoding="async" alt="Published cover of True Spirituality">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="true-spirituality">True Spirituality</h3>
+        <p class="reading-author">Francis A. Schaeffer</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.537217">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780684815008" src="img/books/the-cost-of-discipleship.webp" width="309" height="475" loading="lazy" decoding="async" alt="Published cover of The Cost of Discipleship">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-cost-of-discipleship">The Cost of Discipleship</h3>
+        <p class="reading-author">Dietrich Bonhoeffer</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.501502">
+          <div class="reading-front-art">
+            <img data-cover-source="https://banneroftruth.org/uk/store/christian-living/indwelling-sin-in-believers/?attribute_pa_binding=paperback" src="img/books/indwelling-sin.webp" width="333" height="500" loading="lazy" decoding="async" alt="Published cover of Indwelling Sin in Believers">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="indwelling-sin">Indwelling Sin in Believers</h3>
+        <p class="reading-author">John Owen</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.506024">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780851517407" src="img/books/the-bruised-reed.webp" width="332" height="500" loading="lazy" decoding="async" alt="Published cover of The Bruised Reed">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-bruised-reed">The Bruised Reed</h3>
+        <p class="reading-author">Richard Sibbes</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.506024">
+          <div class="reading-front-art">
+            <img data-cover-source="https://banneroftruth.org/us/store/christian-living/dying-thoughts/" src="img/books/dying-thoughts.webp" width="332" height="500" loading="lazy" decoding="async" alt="Published cover of Dying Thoughts">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="dying-thoughts">Dying Thoughts</h3>
+        <p class="reading-author">Richard Baxter</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.661130">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780830816507" src="img/books/knowing-god.webp" width="301" height="500" loading="lazy" decoding="async" alt="Published cover of Knowing God">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="knowing-god">Knowing God</h3>
+        <p class="reading-author">J. I. Packer</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage">
+          <div class="reading-front-art">
+            <img data-cover-source="https://standardebooks.org/ebooks/john-bunyan/the-pilgrims-progress" src="img/books/the-pilgrims-progress.webp" width="440" height="660" loading="lazy" decoding="async" alt="Standard Ebooks edition cover of The Pilgrim’s Progress">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-pilgrims-progress">The Pilgrim’s Progress</h3>
+        <p class="reading-author">John Bunyan</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.547988">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9780802813879" src="img/books/spiritual-depression.webp" width="323" height="500" loading="lazy" decoding="async" alt="Published cover of Spiritual Depression: Its Causes and Cure">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="spiritual-depression">Spiritual Depression: Its Causes and Cure</h3>
+        <p class="reading-author">D. Martyn Lloyd-Jones</p>
+      </div>
+    </li>
+    <li class="reading-entry" data-reveal>
+      <div class="reading-object">
+        <div class="reading-stage" style="--cover-height-ratio: 1.557632">
+          <div class="reading-front-art">
+            <img data-cover-source="https://openlibrary.org/isbn/9781848711464" src="img/books/the-heart-of-christ.webp" width="321" height="500" loading="lazy" decoding="async" alt="Published cover of The Heart of Christ">
+          </div>
+        </div>
+      </div>
+      <div class="reading-note">
+        <h3 id="the-heart-of-christ">The Heart of Christ</h3>
+        <p class="reading-author">Thomas Goodwin</p>
       </div>
     </li>
   </ol>
-</section>
-
-<section class="section frame about-index" aria-labelledby="about-aws-title">
-  <div class="about-index-heading" data-reveal>
-    <h2 class="h2" id="about-aws-title">AWS services I’ve used</h2>
-    <a class="link" href="projects#services">Browse the project stacks <span aria-hidden="true">&rarr;</span></a>
-  </div>
-  <div class="about-aws-grid">
-    <section data-reveal>
-      <h3>Compute</h3>
-      <dl>
-        <div><dt>Amazon EC2</dt><dd>Runs Nginx in Secure EC2 and the temporary BayanihanDR recovery host.</dd></div>
-        <div><dt>AWS Lambda</dt><dd>Handles ticket requests, listing moderation, and incident events.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Networking and delivery</h3>
-      <dl>
-        <div><dt>Amazon VPC</dt><dd>Defines subnets and routing for Secure EC2 and BayanihanDR.</dd></div>
-        <div><dt>Amazon API Gateway</dt><dd>Exposes the Ticketing API and Opsentra’s authenticated API.</dd></div>
-        <div><dt>Amazon CloudFront</dt><dd>Delivers Teolohiya.site through Amplify Hosting.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Storage and databases</h3>
-      <dl>
-        <div><dt>Amazon DynamoDB</dt><dd>Stores tickets, listings, and Opsentra incident history.</dd></div>
-        <div><dt>Amazon S3</dt><dd>Stores Teolohiya.site photos and verified BayanihanDR backups.</dd></div>
-        <div><dt>Amazon EBS</dt><dd>Provides the Secure EC2 volume and its backup snapshot.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Security and identity</h3>
-      <dl>
-        <div><dt>AWS Identity and Access Management (IAM)</dt><dd>Scopes permissions for functions, instances, and backup uploads.</dd></div>
-        <div><dt>Amazon Cognito</dt><dd>Manages sign-in and role groups for Teolohiya.site and Opsentra.</dd></div>
-        <div><dt>AWS Certificate Manager</dt><dd>Provides HTTPS for Teolohiya.site through Amplify.</dd></div>
-        <div><dt>AWS IAM Identity Center</dt><dd>Provides sign-on with temporary credentials for BayanihanDR operations.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Application integration</h3>
-      <dl>
-        <div><dt>AWS AppSync</dt><dd>Serves the GraphQL listings API for Teolohiya.site.</dd></div>
-        <div><dt>Amazon SNS</dt><dd>Sends critical-ticket emails and Opsentra incident alerts.</dd></div>
-        <div><dt>Amazon EventBridge</dt><dd>Routes alarms and runbook status events in Opsentra.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Operations, monitoring, and cost</h3>
-      <dl>
-        <div><dt>AWS Systems Manager</dt><dd>Provides Session Manager access and runs approved Opsentra fixes.</dd></div>
-        <div><dt>Amazon CloudWatch</dt><dd>Collects logs and tracks health and errors across the AWS labs.</dd></div>
-        <div><dt>AWS Budgets</dt><dd>Tracks spending and sends alerts for builds such as BayanihanDR.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Deployment</h3>
-      <dl>
-        <div><dt>AWS Amplify Gen 2</dt><dd>Hosts Teolohiya.site and manages its backend deployments.</dd></div>
-        <div><dt>AWS CloudFormation</dt><dd>Provisions the resources defined by the Amplify backend.</dd></div>
-      </dl>
-    </section>
-    <section data-reveal>
-      <h3>Infrastructure tools</h3>
-      <dl>
-        <div><dt>Terraform</dt><dd>Provisions Opsentra’s control plane and the BayanihanDR recovery site.</dd></div>
-        <div><dt>AWS CDK</dt><dd>Defines Teolohiya.site infrastructure through Amplify Gen 2.</dd></div>
-      </dl>
-    </section>
-  </div>
+  <template id="reading-book-template">
+    <div class="reading-book">
+      <div class="reading-board">
+        <div class="reading-lining" aria-hidden="true"></div>
+      </div>
+      <div class="reading-back" aria-hidden="true"><span></span><small>Reconstructed back</small></div>
+      <div class="reading-spine" aria-hidden="true"><span></span></div>
+      <div class="reading-edge reading-edge--fore" aria-hidden="true"></div>
+      <div class="reading-edge reading-edge--top" aria-hidden="true"></div>
+      <div class="reading-edge reading-edge--bottom" aria-hidden="true"></div>
+      <div class="reading-page" aria-hidden="true"><span></span><small></small></div>
+    </div>
+    <button class="reading-cover-trigger" type="button" aria-describedby="reading-keys" aria-keyshortcuts="ArrowLeft ArrowRight Escape"></button>
+  </template>
+  <p class="sr-only" id="reading-keys">Press Enter or Space to open or close. Use the left or right arrow to flip, or Escape to return to the front cover.</p>
 </section>
 <section class="section frame direction" aria-labelledby="dir-title">
   <div class="dir-band" data-reveal>
     <div>
-      <h2 class="h2" id="dir-title">Where I’m heading</h2>
-      <p class="lead">I’m working toward a role in cloud infrastructure. I learn by deploying projects myself, then figuring out how to keep them running and make them easier to support.</p>
+      <h2 class="h2" id="dir-title">Let’s connect</h2>
+      <p class="lead">I’d like to hear from people working in cloud infrastructure or building tools that help their communities.</p>
     </div>
     <div class="dir-links">
       <a class="btn btn--dark" href="projects">See my projects <span aria-hidden="true">&rarr;</span></a>
@@ -221,5 +530,7 @@
 </footer>
 
 <script src="js/main.js?v=bantaydns-nav" defer></script>
+<script src="js/books.js?v=5" defer></script>
+<script src="js/steam-artwork.js?v=1" defer></script>
 </body>
 </html>

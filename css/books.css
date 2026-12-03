@@ -1,0 +1,231 @@
+.reading-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 12px;
+}
+
+.reading-heading .lead { max-width: 44ch; margin-top: 12px; }
+.reading-shelf-controls { display: flex; gap: 8px; }
+.reading-shelf-controls[hidden] { display: none; }
+.reading-shelf-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--surface-hover);
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--surface);
+  font: inherit;
+  cursor: pointer;
+}
+.reading-shelf-controls button:hover:enabled { background: var(--surface-hover); }
+.reading-shelf-controls button:disabled { opacity: .4; cursor: default; }
+
+.reading-list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(160px, 17vw, 194px);
+  gap: 8px;
+  margin: 0;
+  padding: 4px 0 14px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x proximity;
+  list-style: none;
+}
+
+.reading-entry {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.reading-object { min-width: 0; }
+.reading-stage {
+  --cover-width: clamp(82px, 10vw, 100px);
+  --cover-height-ratio: 1.5;
+  --depth: 13px;
+  --half-depth: calc(var(--depth) / 2);
+  --binding: #434d55;
+  display: grid;
+  place-items: end center;
+  position: relative;
+  height: 192px;
+  padding-bottom: 14px;
+  perspective: 850px;
+}
+
+.reading-entry:nth-child(3n + 2) .reading-stage { --binding: #644640; --depth: 11px; }
+.reading-entry:nth-child(3n) .reading-stage { --binding: #48533e; --depth: 16px; }
+
+.reading-stage::before {
+  content: "";
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  width: var(--cover-width);
+  height: 16px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 45%);
+  filter: blur(12px);
+  transform: translateX(-50%);
+  transition: transform 550ms ease;
+}
+
+.reading-stage:has([data-book-view="open"])::before { transform: translateX(-56%) scaleX(1.4); }
+.reading-book, .reading-front-art {
+  position: relative;
+  width: var(--cover-width);
+  aspect-ratio: 1 / var(--cover-height-ratio);
+}
+
+.reading-book {
+  transform-style: preserve-3d;
+  transform: rotateY(-12deg) rotateX(3deg);
+  transition: transform 650ms var(--ease-out);
+}
+
+.reading-board, .reading-book .reading-front-art, .reading-lining, .reading-back, .reading-page {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+}
+
+.reading-board {
+  transform: translateZ(var(--half-depth));
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  transition: transform 650ms var(--ease-out);
+}
+
+.reading-front-art, .reading-lining, .reading-back, .reading-page, .reading-spine {
+  backface-visibility: hidden;
+}
+
+.reading-front-art {
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: var(--binding);
+  border-radius: 2px 3px 3px 2px;
+  box-shadow: inset 3px 0 5px rgb(0 0 0 / 30%);
+}
+
+.reading-front-art img { width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+.reading-lining { background: #dcd2bd; transform: rotateY(180deg) translateZ(1px); }
+
+.reading-back, .reading-page {
+  display: grid;
+  align-content: center;
+  gap: 14px;
+  padding: 14%;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: var(--step-small);
+}
+
+.reading-back {
+  color: white;
+  background: var(--binding);
+  box-shadow: inset 0 0 0 5px rgb(0 0 0 / 15%);
+  transform: rotateY(180deg) translateZ(var(--half-depth));
+}
+
+.reading-page {
+  color: #30291e;
+  background: #eee7d7;
+  box-shadow: inset 8px 0 12px -8px #86795f;
+  transform: translateZ(calc(var(--half-depth) - 2px)) scale(.97);
+}
+
+.reading-spine, .reading-edge {
+  position: absolute;
+  background: #e3dbc8;
+}
+
+.reading-spine, .reading-edge--fore {
+  top: 0;
+  height: 100%;
+  width: var(--depth);
+}
+
+.reading-spine {
+  left: calc(-1 * var(--half-depth));
+  display: grid;
+  place-items: center;
+  padding: 3px;
+  overflow: hidden;
+  transform: rotateY(-90deg);
+  background: var(--binding);
+  color: white;
+  box-shadow: inset 0 0 4px rgb(0 0 0 / 45%);
+}
+
+.reading-spine span {
+  max-height: 90%;
+  overflow: hidden;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 9px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.reading-edge--fore {
+  right: calc(-1 * var(--half-depth));
+  transform: rotateY(90deg) scaleY(.98);
+  background: repeating-linear-gradient(90deg, #c5baa3, #e9e2d1 1px, #e9e2d1 3px);
+}
+
+.reading-edge--top, .reading-edge--bottom {
+  left: 0;
+  height: var(--depth);
+  width: 100%;
+  background: repeating-linear-gradient(0deg, #c5baa3, #e9e2d1 1px, #e9e2d1 3px);
+}
+
+.reading-edge--top { top: calc(-1 * var(--half-depth)); transform: rotateX(90deg) scaleX(.98); }
+.reading-edge--bottom { bottom: calc(-1 * var(--half-depth)); transform: rotateX(-90deg) scaleX(.98); }
+.reading-book[data-book-view="back"] { transform: rotateY(165deg) rotateX(-3deg); }
+.reading-book[data-book-view="open"] { transform: translateX(38%) rotateY(-7deg); }
+.reading-book[data-book-view="open"] .reading-board { transform: translateZ(var(--half-depth)) rotateY(-145deg); }
+
+.reading-cover-trigger {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  translate: -50% 0;
+  width: var(--cover-width);
+  aspect-ratio: 1 / var(--cover-height-ratio);
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.reading-note { padding: 4px 8px 0; text-align: center; }
+.reading-note h3 { font-size: 1rem; line-height: 1.2; font-weight: 500; }
+.reading-author { margin-top: 4px; color: var(--muted); font-size: var(--step-small); line-height: 1.25; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .reading-stage.is-tracking .reading-book[data-book-view="front"] {
+    transform: translateY(-5px) rotateY(var(--reading-yaw)) rotateX(var(--reading-pitch));
+  }
+  .reading-stage.is-tracking:not(:has([data-book-view="open"]))::before {
+    transform: translateX(var(--reading-shadow)) scaleX(.85);
+  }
+  .reading-stage:has(.reading-cover-trigger:hover) .reading-book[data-book-view="front"] .reading-board {
+    transform: translateZ(var(--half-depth)) rotateY(-24deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .reading-stage { height: 161px; }
+  .reading-heading .lead { font-size: var(--step-body); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reading-book, .reading-board, .reading-stage::before { transition: none; }
+}

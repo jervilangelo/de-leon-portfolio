@@ -1,0 +1,230 @@
+.profile-intro {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+  margin-bottom: clamp(32px, 6vw, 76px);
+}
+
+.profile-intro .lead { max-width: 45ch; }
+.profile-section-nav { width: min(100%, 47rem); margin-top: 12px; }
+.profile-section-nav p { color: var(--muted); font-size: var(--step-small); margin-bottom: 6px; }
+.profile-section-nav ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.profile-section-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding-block: 7px;
+  border-block-start: 1px solid var(--surface-hover);
+  text-decoration: none;
+  color: var(--ink);
+  font-size: var(--step-small);
+}
+.profile-section-nav a span { color: var(--accent-strong); }
+.profile-section-nav a:is(:hover, :focus-visible) { color: var(--accent-strong); border-color: var(--accent); }
+
+.profile-story-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-areas:
+    "portrait narrative"
+    "career career";
+  column-gap: clamp(28px, 6vw, 88px);
+  row-gap: clamp(24px, 4vw, 52px);
+  align-items: start;
+}
+
+.profile-portrait { grid-area: portrait; margin: 0; }
+.profile-portrait img { display: block; width: 100%; height: auto; background: var(--surface); }
+.profile-portrait figcaption { color: var(--muted); font-size: var(--step-small); margin-top: 10px; }
+
+.profile-narrative {
+  grid-area: narrative;
+  display: grid;
+  gap: 1em;
+  max-width: 57ch;
+  font-size: var(--step-body);
+  line-height: 1.55;
+}
+
+.profile-direction {
+  border-left: 2px solid var(--accent);
+  margin-top: 8px;
+  padding-left: clamp(14px, 2.5vw, 28px);
+}
+
+.profile-direction p { margin-block: 8px 12px; }
+.profile-career {
+  grid-area: career;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 16px clamp(28px, 6vw, 88px);
+  padding-top: 24px;
+  border-top: 1px solid var(--surface-hover);
+}
+.profile-career header .link { display: inline-block; margin-top: 10px; }
+.profile-milestones { list-style: none; padding: 0; margin: 0; }
+.profile-milestones li { position: relative; padding: 0 0 19px 26px; border-left: 1px solid var(--surface-hover); }
+.profile-milestones li:last-child { padding-bottom: 0; border-color: transparent; }
+.profile-milestones li::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--muted);
+  border-radius: 50%;
+  background: var(--bg);
+}
+.profile-milestones .profile-milestone-current::before { background: var(--accent-strong); border-color: var(--accent-strong); }
+.profile-milestones .profile-milestone-next::before { border-style: dashed; border-color: var(--accent-strong); }
+.profile-milestones h3 { display: flex; align-items: center; gap: 8px; font-size: var(--step-body); font-weight: 500; }
+.profile-milestones img { flex: none; object-fit: contain; }
+.profile-milestones p { margin-top: 3px; color: var(--muted); font-size: var(--step-small); }
+.profile-milestone-current h3, .profile-milestone-next h3 { color: var(--accent-strong); }
+
+.profile-section { padding-top: clamp(62px, 9vw, 124px); }
+.profile-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 24px;
+  margin-bottom: clamp(18px, 4vw, 40px);
+}
+
+.profile-tool-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px clamp(24px, 5vw, 72px);
+}
+.profile-tool-group { border-top: 1px solid var(--surface-hover); }
+.profile-tool-group h3 { font-size: var(--step-lead); font-weight: 500; margin: 16px 0 8px; }
+.profile-tool-group dl { margin: 0; }
+.profile-tool-group dl > div { padding: 8px 0; }
+.profile-tool-group dt { display: flex; align-items: center; gap: 12px; font-weight: 500; }
+.profile-tool-group dt img { flex: none; object-fit: contain; transition: transform var(--t-ui) var(--ease-out); }
+.profile-tool-group dd { margin: 0 0 0 44px; color: var(--muted); font-size: var(--step-small); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .profile-tool-group dl > div:hover img { transform: translateY(-3px); }
+}
+
+.profile-faith {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  gap: 24px clamp(28px, 6vw, 88px);
+}
+.profile-personal-copy, .profile-faith > div { font-size: var(--step-body); line-height: 1.55; }
+.profile-personal-copy p, .profile-faith p { margin-top: 10px; }
+.profile-personal-copy { max-width: 65ch; }
+
+.steam-showcase {
+  --steam-muted: var(--muted);
+  --steam-line: var(--surface-hover);
+  --steam-link: var(--accent-strong);
+  min-width: 0;
+  margin-top: clamp(24px, 5vw, 52px);
+  border: 1px solid var(--steam-line);
+  color: var(--ink);
+  background: transparent;
+}
+.steam-banner { height: clamp(100px, 20vw, 218px); }
+.steam-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.steam-details { padding: 0 clamp(14px, 4vw, 34px) 20px; }
+.steam-identity { position: relative; display: flex; flex-wrap: wrap; align-items: end; gap: 8px 14px; }
+.steam-identity > img {
+  width: clamp(62px, 10vw, 92px);
+  height: auto;
+  border: 3px solid var(--bg);
+  margin-top: -24px;
+}
+.steam-identity p, .steam-stats dt, .steam-showcase small, .steam-meta, .steam-games-status {
+  color: var(--steam-muted);
+  font-size: var(--step-small);
+}
+.steam-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 22px 16px;
+  padding-block: 12px;
+  border-block: 1px solid var(--steam-line);
+}
+.steam-stats div { display: flex; flex-direction: column-reverse; }
+.steam-stats dd { margin: 0; font-size: var(--step-lead); font-variant-numeric: tabular-nums; }
+.steam-featured-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+  padding: 4px 8px;
+  border: 1px solid var(--steam-line);
+}
+.steam-featured-badge img { flex: none; object-fit: contain; }
+.steam-showcase strong, .steam-showcase a small { display: block; }
+.steam-showcase a { color: inherit; }
+.steam-showcase a:not(.link) { text-decoration: none; }
+.steam-showcase a:is(:hover, :focus-visible) strong { text-decoration: underline; }
+.steam-showcase .link { color: var(--steam-link); }
+.steam-showcase :focus-visible { outline-color: var(--steam-link); outline-offset: -2px; }
+.steam-meta, .steam-section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; }
+.steam-section { border-top: 1px solid var(--steam-line); padding: clamp(16px, 4vw, 34px); }
+.steam-section-heading { align-items: end; margin-bottom: 14px; }
+
+.steam-workshop-art {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.637%;
+  width: min(100%, 628px);
+  margin-inline: auto;
+}
+.steam-workshop-art img { display: block; width: 100%; height: auto; }
+.steam-art-toggle {
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 1px solid var(--steam-line);
+  color: var(--steam-link);
+  background: transparent;
+  font: inherit;
+  font-size: var(--step-small);
+  cursor: pointer;
+}
+.steam-art-toggle:hover { background: var(--surface-hover); }
+.steam-games { list-style: none; padding: 0; margin: 0; }
+.steam-games a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 12px;
+  border-top: 1px solid var(--steam-line);
+  padding-block: 8px;
+  font-size: var(--step-small);
+}
+.steam-games img { display: block; max-width: 100%; height: auto; }
+
+.profile-faith { margin-top: clamp(38px, 6vw, 72px); padding-top: 24px; border-top: 1px solid var(--surface-hover); }
+.profile-projects { list-style: none; margin: 0; padding: 0; }
+.profile-projects li { display: flex; gap: 12px; align-items: start; padding: 12px 0; }
+.profile-projects li + li { border-top: 1px solid var(--surface-hover); }
+.profile-projects img { flex: none; object-fit: contain; }
+.profile-projects h4 { font-size: var(--step-body); font-weight: 500; }
+.profile-projects p { margin-top: 4px; color: var(--muted); }
+
+@media (max-width: 700px) {
+  .profile-section-nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .profile-story-grid { grid-template-columns: 1fr; grid-template-areas: "portrait" "narrative" "career"; }
+  .profile-portrait { max-width: 460px; }
+  .profile-career, .profile-tool-groups, .profile-faith { grid-template-columns: minmax(0, 1fr); }
+  .steam-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steam-featured-badge { margin-left: 0; }
+}

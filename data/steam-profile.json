@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "url": "https://steamcommunity.com/id/plgrm777/",
+  "name": "Pilgr1m",
+  "level": 21,
+  "avatar": "img/about/steam-avatar.webp",
+  "background": "img/about/steam-background.webp",
+  "gamesOwned": 92,
+  "badgesEarned": 12,
+  "achievements": 614,
+  "rareAchievements": 249,
+  "workshop": [
+    {
+      "id": "3625848711",
+      "art": "img/about/steam/workshop-3625848711.webp",
+      "animation": "img/about/steam/workshop-3625848711.gif",
+      "source": "https://images.steamusercontent.com/ugc/18408060158331440880/E223B97666C76A838CBEE31D94D6BC29DA526004/"
+    },
+    {
+      "id": "3625848966",
+      "art": "img/about/steam/workshop-3625848966.webp",
+      "animation": "img/about/steam/workshop-3625848966.gif",
+      "source": "https://images.steamusercontent.com/ugc/16672268057203523837/BE4E7A175EB04F28F17A66C95C464D78EC74BC0A/"
+    },
+    {
+      "id": "3625849060",
+      "art": "img/about/steam/workshop-3625849060.webp",
+      "animation": "img/about/steam/workshop-3625849060.gif",
+      "source": "https://images.steamusercontent.com/ugc/15224947363631185969/327D399918D8B2C733590EB57E1810EE7C91B049/"
+    },
+    {
+      "id": "3625849168",
+      "art": "img/about/steam/workshop-3625849168.webp",
+      "animation": "img/about/steam/workshop-3625849168.gif",
+      "source": "https://images.steamusercontent.com/ugc/10666855889609724882/24DB3D751FC3CB546BC337156BFB422DFFEC1256/"
+    },
+    {
+      "id": "3625849408",
+      "art": "img/about/steam/workshop-3625849408.webp",
+      "animation": "img/about/steam/workshop-3625849408.gif",
+      "source": "https://images.steamusercontent.com/ugc/15218621929533332551/D9C3B1D3E6A511AB9B0FE9E72E94DA37125CB877/"
+    }
+  ],
+  "featuredBadge": {
+    "title": "Global Sentinel",
+    "detail": "Counter-Strike 2",
+    "path": "gamecards/730",
+    "art": "img/about/steam/badge-global-sentinel.webp"
+  },
+  "mostPlayed": []
+}
