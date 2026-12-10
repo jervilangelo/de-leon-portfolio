@@ -8,7 +8,7 @@
 
 I work in **HRIS Technical Support** and build practical systems to deepen my experience with cloud computing, infrastructure, networking, and software development.
 
-**[Explore my portfolio](https://jervilangelo.online/)** · [Projects](https://jervilangelo.online/projects) · [Certifications](https://jervilangelo.online/certifications) · [Journey](https://jervilangelo.online/journey) · [Contact](https://jervilangelo.online/contact)
+**[Live Portfolio](https://jervilangelo.online/)** · [Projects](https://jervilangelo.online/projects) · [Certifications](https://jervilangelo.online/certifications) · [Journey](https://jervilangelo.online/journey) · [Contact](https://jervilangelo.online/contact)
 
 <br />
 
@@ -22,11 +22,7 @@ I work in **HRIS Technical Support** and build practical systems to deepen my ex
 
 ## About this portfolio
 
-**Building my way into the cloud** is more than a headline. This site documents what I have learned by building, testing, troubleshooting, and improving real projects.
-
-My professional experience in technical support informs how I approach systems: understand the problem, reduce unnecessary complexity, document the solution, and make the result useful for someone else.
-
-The portfolio brings together cloud projects, software applications, professional certifications, and creative work. It is a personal record of learning and experimentation—not a claim that every project is production-scale.
+This portfolio showcases my information technology experience in HRIS technical support and onsite IT, alongside hands-on cloud computing, infrastructure, and software development projects. It also records the certifications and coursework I pursue as part of my ongoing professional development.
 
 ## Selected work
 
@@ -50,6 +46,22 @@ The full [Projects page](https://jervilangelo.online/projects) includes addition
 - **Resume / CV:** professional experience and technical capabilities.
 - **Services:** websites, design, and other creative work.
 - **Contact:** ways to connect about technical opportunities and collaborative projects.
+
+## Certifications and learning credentials
+
+The portfolio lists **18 earned credentials**, including professional certifications, professional certificates, and course completions. The counts below reflect the listed credentials for each issuer.
+
+| Issuer | Credentials and verification |
+| :-- | :-- |
+| Amazon Web Services (2) | [AWS Certified Cloud Practitioner](https://www.credly.com/badges/288410a2-4082-4f35-aa7a-b700e636a4ae/linked_in_profile) · [AWS Certified AI Practitioner](https://www.credly.com/badges/69244e1f-ff05-4cae-99f3-bb521c658079/public_url) |
+| Oracle (3) | [Oracle Cloud Infrastructure Certified Architect Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=DEC3D447255DA444302BC82C357B1D6A0683BAC00377B8927ECFA320C5537014) · [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=3FA5AF9333F9ED712E262BA8A86421975241ECDD293F362F8F83AC2D94639242) · [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=65E6F94D89BDDF6F2491DC77B17697DCB7B66918AFA5D572592CC413CF23709E) |
+| Fortinet (3) | [Fortinet NSE 1 Certified in Cybersecurity](https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url) · [Fortinet NSE 2 Certified in Cybersecurity](https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url) · [Fortinet NSE 3 Certified in Cybersecurity](https://www.credly.com/badges/88288ecf-89ec-43d5-9ec9-40a56e97117e) |
+| Atlassian (1) | [Jira Service Management Fundamentals with AI](https://cp.certmetrics.com/atlassian/en/public/badge/c?id=712020:f494118e-49cd-4fa1-94cd-59c07d0f06c4&ccat=73&date=2026-12-9) |
+| Google (2) | [Google System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/records/CZDIWQ17CQ5I) · [Google IT Support Professional Certificate](https://coursera.org/verify/professional-cert/4WF59HM2YAON) |
+| Cisco (4) | [Networking Basics](https://www.credly.com/badges/404bbb19-351f-4fae-9d9e-b72718a744fa/public_url) · [CyberOps Associate](https://www.credly.com/badges/51c76942-b928-47eb-8a49-53b52c83a9a6/public_url) · [CCNA: Switching, Routing, and Wireless Essentials](https://www.credly.com/badges/c3dcb35c-7b3a-40ce-9831-3a52850032e7/public_url) · [CCNA: Introduction to Networks](https://www.credly.com/badges/c585d427-7005-42ef-8ca6-b1145a8d0656/public_url) |
+| Cisco Networking Academy (1) | NDG Linux Essentials |
+| Autodesk (1) | [Autodesk Certified User: Maya](https://jervilangelo.online/certifications/autodesk-maya.pdf) |
+| Certiport (1) | [Information Technology Specialist in Databases](https://jervilangelo.online/certifications/its-databases.pdf) |
 
 ## Built and designed
 
@@ -86,7 +98,7 @@ python -m http.server 8000
 
 Open **http://localhost:8000/** in your browser.
 
-You can also use a VS Code local static-server extension. No Node build step is required for the website itself.
+You can also use a VS Code local static-server extension. No dependency installation or build step is required. GitHub Pages serves the static files from the root of `main`.
 
 ## The README illustration
 
@@ -96,7 +108,7 @@ The SVG is a stylized illustration, not a screenshot or official AWS logo set. A
 
 ## Connect
 
-**[Visit the portfolio](https://jervilangelo.online/)** · **[GitHub](https://github.com/jervilangelo)** · **[LinkedIn](https://www.linkedin.com/in/jervilangelo/)** · **[Contact page](https://jervilangelo.online/contact)**
+**[Visit the portfolio](https://jervilangelo.online/)** · **[GitHub Profile](https://github.com/jervilangelo)** · **[LinkedIn](https://www.linkedin.com/in/jervilangelo/)** · **[Contact page](https://jervilangelo.online/contact)**
 
 ---
 
