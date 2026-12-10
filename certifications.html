@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="css/main.css?v=projects-about">
 <link rel="stylesheet" href="css/experience.css?v=1">
 <link rel="stylesheet" href="css/pages.css?v=cert-showcase">
-<link rel="stylesheet" href="css/certifications.css?v=1">
+<link rel="stylesheet" href="css/certifications.css?v=gallery">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
@@ -69,23 +69,12 @@
 <main id="main">
 
 <section class="frame cert-intro" aria-labelledby="page-title" data-enter>
-  <div>
-    <h1 id="page-title">Certifications</h1>
-    <p class="lead">Cloud, cybersecurity, and IT service management credentials, with links to verify them directly.</p>
-  </div>
-  <nav class="cert-index" aria-label="Browse credentials">
-    <ul>
-      <li><a href="#atlassian-certs">Atlassian</a></li>
-      <li><a href="#oracle-certs">Oracle Cloud</a></li>
-      <li><a href="#aws-certs">AWS</a></li>
-      <li><a href="#fortinet-certs">Fortinet</a></li>
-      <li><a href="#cert-title">Earlier credentials</a></li>
-    </ul>
-  </nav>
+  <h1 id="page-title">Certifications</h1>
+  <p class="lead">Credentials in cloud computing, cybersecurity, IT support, and design.</p>
 </section>
 
-<section class="frame cert-gallery" aria-labelledby="atlassian-certs" data-provider="atlassian">
-  <h2 class="h3" id="atlassian-certs">Atlassian</h2>
+<section class="frame cert-gallery" aria-labelledby="cert-title">
+  <h2 class="sr-only" id="cert-title">All credentials</h2>
   <ul class="cert-cards">
     <li class="cert-card" id="jira-service-management">
       <a class="cert-card-link" href="https://cp.certmetrics.com/atlassian/en/public/badge/c?id=712020:f494118e-49cd-4fa1-94cd-59c07d0f06c4&amp;ccat=73&amp;date=2026-12-9" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
@@ -97,18 +86,32 @@
         </div>
       </a>
     </li>
-  </ul>
-</section>
-
-<section class="frame cert-gallery" aria-labelledby="oracle-certs" data-provider="oracle">
-  <h2 class="h3" id="oracle-certs">Oracle Cloud Infrastructure</h2>
-  <ul class="cert-cards">
     <li class="cert-card">
       <a class="cert-card-link" href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=DEC3D447255DA444302BC82C357B1D6A0683BAC00377B8927ECFA320C5537014" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
         <span class="cert-stage"><img src="badges/oci-arch.png" width="292" height="276" alt="" decoding="async" loading="lazy"></span>
         <div class="cert-details">
           <h3>Oracle Cloud Infrastructure Certified Architect Associate</h3>
           <p class="muted small">Oracle · 2026</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card" id="aws-cloud-practitioner">
+      <a class="cert-card-link" href="https://www.credly.com/badges/288410a2-4082-4f35-aa7a-b700e636a4ae/linked_in_profile" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/aws-ccp.png" srcset="badges/aws-ccp-336.webp 336w, badges/aws-ccp.png 600w" sizes="152px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>AWS Certified Cloud Practitioner</h3>
+          <p class="muted small">Amazon Web Services · 2026</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://www.credly.com/badges/69244e1f-ff05-4cae-99f3-bb521c658079/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/aws-ai-practitioner.png" srcset="badges/aws-ai-practitioner-336.webp 336w, badges/aws-ai-practitioner.png 600w" sizes="152px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>AWS Certified AI Practitioner</h3>
+          <p class="muted small">Amazon Web Services · Jul 2026</p>
           <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
         </div>
       </a>
@@ -133,61 +136,9 @@
         </div>
       </a>
     </li>
-  </ul>
-</section>
-
-<section class="frame cert-gallery" aria-labelledby="aws-certs" data-provider="aws">
-  <h2 class="h3" id="aws-certs">Amazon Web Services</h2>
-  <ul class="cert-cards">
-    <li class="cert-card" id="aws-cloud-practitioner">
-      <a class="cert-card-link" href="https://www.credly.com/badges/288410a2-4082-4f35-aa7a-b700e636a4ae/linked_in_profile" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
-        <span class="cert-stage"><img src="badges/aws-ccp.png" srcset="badges/aws-ccp-336.webp 336w, badges/aws-ccp.png 600w" sizes="164px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
-        <div class="cert-details">
-          <h3>AWS Certified Cloud Practitioner</h3>
-          <p class="muted small">Amazon Web Services · 2026</p>
-          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
-        </div>
-      </a>
-    </li>
-    <li class="cert-card">
-      <a class="cert-card-link" href="https://www.credly.com/badges/69244e1f-ff05-4cae-99f3-bb521c658079/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
-        <span class="cert-stage"><img src="badges/aws-ai-practitioner.png" srcset="badges/aws-ai-practitioner-336.webp 336w, badges/aws-ai-practitioner.png 600w" sizes="164px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
-        <div class="cert-details">
-          <h3>AWS Certified AI Practitioner</h3>
-          <p class="muted small">Amazon Web Services · Jul 2026</p>
-          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
-        </div>
-      </a>
-    </li>
-  </ul>
-</section>
-
-<section class="frame cert-gallery" aria-labelledby="fortinet-certs" data-provider="fortinet">
-  <h2 class="h3" id="fortinet-certs">Fortinet</h2>
-  <ul class="cert-cards">
-    <li class="cert-card" id="fortinet-nse-1">
-      <a class="cert-card-link" href="https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
-        <span class="cert-stage"><img src="img/nse1.png" srcset="img/nse1-336.webp 336w, img/nse1.png 2000w" sizes="164px" width="2000" height="2000" alt="" decoding="async" loading="lazy"></span>
-        <div class="cert-details">
-          <h3>Fortinet NSE 1 Certified in Cybersecurity</h3>
-          <p class="muted small">Fortinet · Earned</p>
-          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
-        </div>
-      </a>
-    </li>
-    <li class="cert-card" id="fortinet-nse-2">
-      <a class="cert-card-link" href="https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
-        <span class="cert-stage"><img src="img/nse2.png" srcset="img/nse2-336.webp 336w, img/nse2.png 680w" sizes="164px" width="680" height="680" alt="" decoding="async" loading="lazy"></span>
-        <div class="cert-details">
-          <h3>Fortinet NSE 2 Certified in Cybersecurity</h3>
-          <p class="muted small">Fortinet · Earned</p>
-          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
-        </div>
-      </a>
-    </li>
     <li class="cert-card" id="fortinet-nse-3">
       <a class="cert-card-link" href="https://www.credly.com/badges/88288ecf-89ec-43d5-9ec9-40a56e97117e" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
-        <span class="cert-stage"><img src="img/nse3.png" srcset="img/nse3-336.webp 336w, img/nse3.png 680w" sizes="164px" width="680" height="680" alt="" decoding="async" loading="lazy"></span>
+        <span class="cert-stage"><img src="img/nse3.png" srcset="img/nse3-336.webp 336w, img/nse3.png 680w" sizes="152px" width="680" height="680" alt="" decoding="async" loading="lazy"></span>
         <div class="cert-details">
           <h3>Fortinet NSE 3 Certified in Cybersecurity</h3>
           <p class="muted small">Fortinet · Earned</p>
@@ -195,28 +146,116 @@
         </div>
       </a>
     </li>
+    <li class="cert-card" id="fortinet-nse-2">
+      <a class="cert-card-link" href="https://www.credly.com/badges/436c77b4-2186-42e7-8540-19141e19fe47/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="img/nse2.png" srcset="img/nse2-336.webp 336w, img/nse2.png 680w" sizes="152px" width="680" height="680" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Fortinet NSE 2 Certified in Cybersecurity</h3>
+          <p class="muted small">Fortinet · Earned</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card" id="fortinet-nse-1">
+      <a class="cert-card-link" href="https://www.credly.com/badges/8d91e0da-df61-4701-9509-a9866008f754/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="img/nse1.png" srcset="img/nse1-336.webp 336w, img/nse1.png 2000w" sizes="152px" width="2000" height="2000" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Fortinet NSE 1 Certified in Cybersecurity</h3>
+          <p class="muted small">Fortinet · Earned</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://www.coursera.org/account/accomplishments/records/CZDIWQ17CQ5I" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/google-sysadmin-it-infrastructure.png" srcset="badges/google-sysadmin-it-infrastructure-336.webp 336w, badges/google-sysadmin-it-infrastructure.png 800w" sizes="152px" width="800" height="800" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Google System Administration and IT Infrastructure Services</h3>
+          <p class="muted small">Google · 2026</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://coursera.org/verify/professional-cert/4WF59HM2YAON" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/google-it-support.png" srcset="badges/google-it-support-336.webp 336w, badges/google-it-support.png 800w" sizes="152px" width="800" height="800" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Google IT Support Professional Certificate</h3>
+          <p class="muted small">Google · 2026</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://www.credly.com/badges/404bbb19-351f-4fae-9d9e-b72718a744fa/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/cisco-networking-basics.png" srcset="badges/cisco-networking-basics-336.webp 336w, badges/cisco-networking-basics.png 650w" sizes="152px" width="650" height="650" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Networking Basics</h3>
+          <p class="muted small">Cisco · 2026</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="certifications/autodesk-maya.pdf" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/autodesk-maya.png" srcset="badges/autodesk-maya-336.webp 336w, badges/autodesk-maya.png 600w" sizes="152px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Autodesk Certified User: Maya</h3>
+          <p class="muted small">Autodesk · 2023</p>
+          <span class="cert-action">View certificate <span aria-hidden="true">&#8594;</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <div class="cert-card-link">
+        <div class="cert-details">
+          <h3>NDG Linux Essentials</h3>
+          <p class="muted small">Cisco Networking Academy · 2023</p>
+          <span class="cert-action">No public verification link</span>
+        </div>
+      </div>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://www.credly.com/badges/51c76942-b928-47eb-8a49-53b52c83a9a6/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/cisco-cyberops-associate.png" srcset="badges/cisco-cyberops-associate-336.webp 336w, badges/cisco-cyberops-associate.png 600w" sizes="152px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>CyberOps Associate</h3>
+          <p class="muted small">Cisco · 2022</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://www.credly.com/badges/c3dcb35c-7b3a-40ce-9831-3a52850032e7/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/ccna-srwe.png" srcset="badges/ccna-srwe-336.webp 336w, badges/ccna-srwe.png 600w" sizes="152px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+          <p class="muted small">Cisco · 2022</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="certifications/its-databases.pdf" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/its-databases.png" srcset="badges/its-databases-336.webp 336w, badges/its-databases.png 800w" sizes="152px" width="800" height="800" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>Information Technology Specialist in Databases</h3>
+          <p class="muted small">Certiport · 2022</p>
+          <span class="cert-action">View certificate <span aria-hidden="true">&#8594;</span></span>
+        </div>
+      </a>
+    </li>
+    <li class="cert-card">
+      <a class="cert-card-link" href="https://www.credly.com/badges/c585d427-7005-42ef-8ca6-b1145a8d0656/public_url" target="_blank" rel="noopener noreferrer" data-cursor-label="Verify">
+        <span class="cert-stage"><img src="badges/ccna-itn.png" srcset="badges/ccna-itn-336.webp 336w, badges/ccna-itn.png 600w" sizes="152px" width="600" height="600" alt="" decoding="async" loading="lazy"></span>
+        <div class="cert-details">
+          <h3>CCNA: Introduction to Networks</h3>
+          <p class="muted small">Cisco · 2021</p>
+          <span class="cert-action">Verify credential <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </div>
+      </a>
+    </li>
   </ul>
-</section>
-
-<section class="section frame certs" aria-labelledby="cert-title">
-  <h2 class="h3" id="cert-title">Foundations and earlier certifications</h2>
-  <div class="cert-table-wrap">
-    <table class="table cert-table">
-      <caption class="sr-only">Earlier certifications by year, with issuer and credential link</caption>
-      <thead><tr><th scope="col">Year</th><th scope="col">Certification</th><th scope="col">Issuer</th><th scope="col" class="r">Credential</th></tr></thead>
-      <tbody>
-        <tr><td class="yr">2026</td><td><a class="cert-table-link" href="https://www.coursera.org/account/accomplishments/records/CZDIWQ17CQ5I" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: Google System Administration and IT Infrastructure Services"><span class="cert-name"><img src="badges/google-sysadmin-it-infrastructure.png" alt="" width="40" height="40" loading="lazy"><span>Google System Administration and IT Infrastructure Services</span></span></a></td><td class="muted">Google</td><td class="r"><a class="link ext" href="https://www.coursera.org/account/accomplishments/records/CZDIWQ17CQ5I" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: Google System Administration and IT Infrastructure Services" tabindex="-1">Verify</a></td></tr>
-        <tr><td class="yr"><span class="sr-only">2026</span></td><td><a class="cert-table-link" href="https://coursera.org/verify/professional-cert/4WF59HM2YAON" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: Google IT Support Professional Certificate"><span class="cert-name"><img src="badges/google-it-support.png" alt="" width="40" height="40" loading="lazy"><span>Google IT Support Professional Certificate</span></span></a></td><td class="muted">Google</td><td class="r"><a class="link ext" href="https://coursera.org/verify/professional-cert/4WF59HM2YAON" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: Google IT Support Professional Certificate" tabindex="-1">Verify</a></td></tr>
-        <tr><td class="yr"><span class="sr-only">2026</span></td><td><a class="cert-table-link" href="https://www.credly.com/badges/404bbb19-351f-4fae-9d9e-b72718a744fa/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: Networking Basics"><span class="cert-name"><img src="badges/cisco-networking-basics.png" alt="" width="40" height="40" loading="lazy"><span>Networking Basics</span></span></a></td><td class="muted">Cisco</td><td class="r"><a class="link ext" href="https://www.credly.com/badges/404bbb19-351f-4fae-9d9e-b72718a744fa/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: Networking Basics" tabindex="-1">Verify</a></td></tr>
-        <tr class="group"><td class="yr">2023</td><td><a class="cert-table-link" href="certifications/autodesk-maya.pdf" aria-label="View certificate: Autodesk Certified User: Maya"><span class="cert-name"><img src="badges/autodesk-maya.png" alt="" width="40" height="40" loading="lazy"><span>Autodesk Certified User: Maya</span></span></a></td><td class="muted">Autodesk</td><td class="r"><a class="link" href="certifications/autodesk-maya.pdf" aria-label="View certificate: Autodesk Certified User: Maya" tabindex="-1">View certificate</a></td></tr>
-        <tr><td class="yr"><span class="sr-only">2023</span></td><td><span class="cert-name"><span class="no-badge" aria-hidden="true">Linux</span><span>NDG Linux Essentials</span></span></td><td class="muted">Cisco Networking Academy</td><td class="r"><span class="sr-only">No public verification link</span></td></tr>
-        <tr class="group"><td class="yr">2022</td><td><a class="cert-table-link" href="https://www.credly.com/badges/51c76942-b928-47eb-8a49-53b52c83a9a6/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: CyberOps Associate"><span class="cert-name"><img src="badges/cisco-cyberops-associate.png" alt="" width="40" height="40" loading="lazy"><span>CyberOps Associate</span></span></a></td><td class="muted">Cisco</td><td class="r"><a class="link ext" href="https://www.credly.com/badges/51c76942-b928-47eb-8a49-53b52c83a9a6/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: CyberOps Associate" tabindex="-1">Verify</a></td></tr>
-        <tr><td class="yr"><span class="sr-only">2022</span></td><td><a class="cert-table-link" href="https://www.credly.com/badges/c3dcb35c-7b3a-40ce-9831-3a52850032e7/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: CCNA: Switching, Routing, and Wireless Essentials"><span class="cert-name"><img src="badges/ccna-srwe.png" alt="" width="40" height="40" loading="lazy"><span>CCNA: Switching, Routing, and Wireless Essentials</span></span></a></td><td class="muted">Cisco</td><td class="r"><a class="link ext" href="https://www.credly.com/badges/c3dcb35c-7b3a-40ce-9831-3a52850032e7/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: CCNA: Switching, Routing, and Wireless Essentials" tabindex="-1">Verify</a></td></tr>
-        <tr><td class="yr"><span class="sr-only">2022</span></td><td><a class="cert-table-link" href="certifications/its-databases.pdf" aria-label="View certificate: Information Technology Specialist in Databases"><span class="cert-name"><img src="badges/its-databases.png" alt="" width="40" height="40" loading="lazy"><span>Information Technology Specialist in Databases</span></span></a></td><td class="muted">Certiport</td><td class="r"><a class="link" href="certifications/its-databases.pdf" aria-label="View certificate: Information Technology Specialist in Databases" tabindex="-1">View certificate</a></td></tr>
-        <tr class="group"><td class="yr">2021</td><td><a class="cert-table-link" href="https://www.credly.com/badges/c585d427-7005-42ef-8ca6-b1145a8d0656/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: CCNA: Introduction to Networks"><span class="cert-name"><img src="badges/ccna-itn.png" alt="" width="40" height="40" loading="lazy"><span>CCNA: Introduction to Networks</span></span></a></td><td class="muted">Cisco</td><td class="r"><a class="link ext" href="https://www.credly.com/badges/c585d427-7005-42ef-8ca6-b1145a8d0656/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify credential: CCNA: Introduction to Networks" tabindex="-1">Verify</a></td></tr>
-      </tbody>
-    </table>
-  </div>
 </section>
 
 </main>
