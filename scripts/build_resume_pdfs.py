@@ -43,6 +43,8 @@ CERTIFICATIONS = (
     "Fortinet NSE 1–3 – Network Security Associate",
     "Cisco: CCNA Introduction to Networks (ITN), Switching, Routing and Wireless Essentials (SRWE), CyberOps",
     "Google IT Support Professional Certificate",
+    "Atlassian: Jira Service Management with AI Fundamentals",
+    "Oracle Cloud Infrastructure Architect Associate",
     "Oracle Cloud Infrastructure Foundations Associate | Oracle Cloud Infrastructure AI Foundations Associate",
 )
 EDUCATION = "BS Information Technology, Major in Animation and Game Development"
@@ -208,7 +210,7 @@ def resume(output, *, ats=False):
         doc.experience(detailed=False)
         doc.skills()
     doc.credentials()
-    filename = "ATS-Optimized-Resume.pdf" if ats else "Professional-Resume.pdf"
+    filename = "Jervil-Angelo-De-Leon-Resume-ATS.pdf" if ats else "Professional-Resume.pdf"
     title = "ATS Resume" if ats else "Professional Resume"
     doc.save(output / filename, title, A4 if ats else LETTER, 36)
 
@@ -235,7 +237,7 @@ def cv(output):
         doc.bullets(bullets)
         doc.story[start:] = [KeepTogether(doc.story[start:])]
     doc.credentials()
-    doc.save(output / "Comprehensive-CV.pdf", "Curriculum Vitae", A4, 44)
+    doc.save(output / "Jervil-Angelo-De-Leon-CV.pdf", "Curriculum Vitae", A4, 44)
 
 
 if __name__ == "__main__":
